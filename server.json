@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/vinculo_empregaticio-mcp",
+  "title": "Vínculo Empregatício",
+  "description": "Looks up employment relationships associated with a company from the CNPJ. Platform-hosted, no crede",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/vinculo_empregaticio-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_vinculo_empregaticio"
+    }
+  ]
+}
